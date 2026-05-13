@@ -101,9 +101,9 @@ Body:
       Novice: novice_set
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     Flags:
       - mortal
     TownBehavior: wander
@@ -122,9 +122,9 @@ Body:
       Alchemist: para_merchant
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     Flags:
       - mortal
     TownBehavior: wander
@@ -136,9 +136,9 @@ Body:
       Knight: para_knight_base
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [50, 80]
@@ -160,9 +160,9 @@ Body:
       Crusader: para_crusader
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [40, 70]
@@ -185,9 +185,9 @@ Body:
       Sage  : para_mage
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [1, 10]
@@ -209,9 +209,9 @@ Body:
       Dancer: para_bow
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [1, 10]
@@ -233,9 +233,9 @@ Body:
       Monk: para_monk
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [60, 90]
@@ -256,9 +256,9 @@ Body:
       AssassinCross: para_assassin_katar
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [50, 80]
@@ -278,9 +278,9 @@ Body:
       Rogue: para_thief
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [40, 70]
@@ -302,9 +302,9 @@ Body:
       Alchemist : para_merchant
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [30, 60]
     JobLevel: [20, 40]
     Str: [50, 80]
@@ -328,9 +328,9 @@ Body:
       SoulLinker        : para_mage
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [60, 90]
@@ -350,9 +350,9 @@ Body:
       Gunslinger: para_gun
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [20, 50]
@@ -372,9 +372,9 @@ Body:
       Ninja: para_ninja
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [40, 70]
     JobLevel: [20, 50]
     Str: [30, 60]

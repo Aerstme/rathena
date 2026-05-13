@@ -99,9 +99,9 @@ Body:
       HighNovice: novice_set
     NameProfile: default
     ChatProfile: default
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     Flags:
       - mortal
     TownBehavior: wander
@@ -122,9 +122,9 @@ Body:
       SoulLinker        : para_mage
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     Flags:
       - mortal
     TownBehavior: wander
@@ -136,9 +136,9 @@ Body:
       LordKnight: para_knight_base
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [90, 99]
     JobLevel: [40, 50]
     Str: [80, 99]
@@ -162,9 +162,9 @@ Body:
       Paladin: para_crusader
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [90, 99]
     JobLevel: [40, 50]
     Str: [50, 80]
@@ -189,9 +189,9 @@ Body:
       Professor : para_mage
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [90, 99]
     JobLevel: [40, 50]
     Str: [1, 10]
@@ -217,9 +217,9 @@ Body:
       Gypsy : para_bow
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [90, 99]
     JobLevel: [40, 50]
     Str: [1, 10]
@@ -241,9 +241,9 @@ Body:
       Champion: para_monk
     NameProfile: default
     ChatProfile: pvp_kill
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     BaseLevel: [90, 99]
     JobLevel: [40, 50]
     Str: [90, 99]
@@ -268,9 +268,9 @@ Body:
       Stalker      : para_thief
     NameProfile: default
     ChatProfile: pvp
-    Hair: [0, 42]
-    HairColor: [0, 131]
-    ClothesColor: [0, 699]
+    Hair: [0, 20]
+    HairColor: [0, 8]
+    ClothesColor: [0, 4]
     Str: [35, 60]
     Agi: [75, 99]
     Vit: [35, 60]
